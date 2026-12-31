@@ -6,7 +6,7 @@ import (
 	"os"
 
 	"github.com/spf13/afero"
-	vfs "github.com/twpayne/go-vfs/v4"
+	vfs "github.com/twpayne/go-vfs/v5"
 )
 
 // An AferoFS implements github.com/spf13/afero.Fs.
